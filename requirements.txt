@@ -1,8 +1,7 @@
-torch 
+streamlit
+stpyvista
+pyvista
+torch
 torch-geometric
 pandas
-matplotlib
-scikit-learn
-streamlit 
-pyvista
-stpyvista
+numpy
